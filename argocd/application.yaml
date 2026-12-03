@@ -1,5 +1,5 @@
 # Argo CD Application untuk aq-service — SS-302 P7
-# Ganti OWNER/REPO dengan repository kelompok. Terapkan dengan:
+# Ganti HarryyHaa/Tugas-LKM7 dengan repository kelompok. Terapkan dengan:
 #   kubectl apply -n argocd -f argocd/application.yaml
 apiVersion: argoproj.io/v1alpha1
 kind: Application
@@ -9,7 +9,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/OWNER/REPO.git
+    repoURL: https://github.com/HarryyHaa/Tugas-LKM7.git
     targetRevision: main
     path: k8s
   destination:
